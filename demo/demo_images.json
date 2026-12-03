@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-11-11T06:37:29Z",
+  "gateway": "http://localhost:8000",
+  "strategy": "correctness_gate_router",
+  "v2b_runs_per_candidate": 5,
+  "criteria": {
+    "HARD": "V2b routed to heavy and correct on every run; always_fast wrong",
+    "EASY": "V2b routed to fast or balanced and correct on every run; always_fast correct"
+  },
+  "images": [
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/37511.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "v2b_tier": "heavy",
+      "v2b_correct": true,
+      "always_fast_correct": false,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "camelus dromedarius",
+        "always_fast_confidence": 0.8675
+      }
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/28511.jpg",
+      "true_label": "giraffa camelopardalis",
+      "category": "HARD",
+      "v2b_tier": "heavy",
+      "v2b_correct": true,
+      "always_fast_correct": false,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "loxodonta africana",
+        "always_fast_confidence": 0.707
+      }
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/36882.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "v2b_tier": "heavy",
+      "v2b_correct": true,
+      "always_fast_correct": false,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy",
+          "heavy"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "camelus dromedarius",
+        "always_fast_confidence": 0.3921
+      }
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/36312.jpg",
+      "true_label": "loxodonta africana",
+      "category": "EASY",
+      "v2b_tier": "balanced",
+      "v2b_correct": true,
+      "always_fast_correct": true,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "balanced",
+          "balanced",
+          "balanced",
+          "balanced",
+          "balanced"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "loxodonta africana",
+        "always_fast_confidence": 0.9823
+      }
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/28402.jpg",
+      "true_label": "loxodonta africana",
+      "category": "EASY",
+      "v2b_tier": "fast",
+      "v2b_correct": true,
+      "always_fast_correct": true,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "fast",
+          "fast",
+          "fast",
+          "fast",
+          "fast"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "loxodonta africana",
+        "always_fast_confidence": 0.9632
+      }
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/12916.jpg",
+      "true_label": "giraffa camelopardalis",
+      "category": "EASY",
+      "v2b_tier": "balanced",
+      "v2b_correct": true,
+      "always_fast_correct": true,
+      "verification": {
+        "v2b_runs": 5,
+        "v2b_tiers": [
+          "balanced",
+          "balanced",
+          "balanced",
+          "balanced",
+          "balanced"
+        ],
+        "v2b_correct_count": 5,
+        "always_fast_prediction": "giraffa camelopardalis",
+        "always_fast_confidence": 0.4922
+      }
+    }
+  ]
+}

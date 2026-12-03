@@ -1,0 +1,44 @@
+InferPilot demo image verification
+====================================================================================================================================
+Generated: 2026-11-11 12:07:29
+Gateway:   http://localhost:8000
+Strategy:  correctness_gate_router x 5, plus always_fast x 1
+
+STATUS  CAT   IMAGE            SPECIES                     V2B                          FAST                   REASON
+------------------------------------------------------------------------------------------------------------------------------------
+KEEP    HARD  37511.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             stable V2b outcome and always_fast contrast confirmed
+KEEP    HARD  28511.jpg        giraffa camelopardalis      5/5 [heavy,heavy,heavy,h] fast wrong             stable V2b outcome and always_fast contrast confirmed
+KEEP    HARD  36882.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             stable V2b outcome and always_fast contrast confirmed
+EXTRA   HARD  36411.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  37359.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  37358.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  34921.jpg        equus quagga                5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  32542.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  30681.jpg        loxodonta africana          5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+EXTRA   HARD  29154.jpg        giraffa camelopardalis      5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+KEEP    EASY  36312.jpg        loxodonta africana          5/5 [balanced,balanced,b] fast correct           stable V2b outcome and always_fast contrast confirmed
+KEEP    EASY  28402.jpg        loxodonta africana          5/5 [fast,fast,fast,fast] fast correct           stable V2b outcome and always_fast contrast confirmed
+KEEP    EASY  12916.jpg        giraffa camelopardalis      5/5 [balanced,balanced,b] fast correct           stable V2b outcome and always_fast contrast confirmed
+EXTRA   EASY  41919.jpg        panthera onca               5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  42403.jpg        puma concolor               5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  784.jpg          syncerus caffer             5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  26392.jpg        panthera onca               5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  25866.jpg        puma concolor               5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  26009.jpg        leopardus pardalis          5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   EASY  26101.jpg        puma concolor               5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+EXTRA   HARD  413.jpg          myrmecophaga tridactyla     5/5 [heavy,heavy,heavy,h] fast wrong             passed verification but category target was already filled
+REJECT  HARD  25552.jpg        helarctos malayanus         0/5 [balanced,balanced,b] not run                V2b tiers ['balanced'] not within expected ['heavy']
+REJECT  HARD  24539.jpg        prionodon linsang           0/5 [balanced,balanced,b] not run                V2b tiers ['balanced'] not within expected ['heavy']
+REJECT  HARD  24542.jpg        prionodon linsang           0/5 [balanced,balanced,b] not run                V2b tiers ['balanced'] not within expected ['heavy']
+REJECT  HARD  8568.jpg         tamandua mexicana           0/5 [balanced,balanced,b] not run                V2b tiers ['balanced'] not within expected ['heavy']
+EXTRA   EASY  13025.jpg        syncerus caffer             5/5 [balanced,balanced,b] fast correct           passed verification but category target was already filled
+------------------------------------------------------------------------------------------------------------------------------------
+Kept 3 HARD and 3 EASY images.
+
+Kept images:
+  HARD  37511.jpg        loxodonta africana  V2b=heavy  fast=camelus dromedarius
+  HARD  28511.jpg        giraffa camelopardalis  V2b=heavy  fast=loxodonta africana
+  HARD  36882.jpg        loxodonta africana  V2b=heavy  fast=camelus dromedarius
+  EASY  36312.jpg        loxodonta africana  V2b=balanced  fast=loxodonta africana
+  EASY  28402.jpg        loxodonta africana  V2b=fast  fast=loxodonta africana
+  EASY  12916.jpg        giraffa camelopardalis  V2b=balanced  fast=giraffa camelopardalis

@@ -7,9 +7,78 @@
   "links": [],
   "panels": [
     {
-      "title": "Request Rate per Tier (predictions/sec)",
+      "title": "Routing decisions per tier (by strategy)",
       "type": "timeseries",
       "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [
+        {
+          "expr": "sum by (tier, strategy) (label_replace(rate(routing_decisions_total[30s]), \"tier\", \"$1\", \"exported_tier\", \"(.*)\"))",
+          "legendFormat": "{{strategy}} → {{tier}}",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "reqps" },
+        "overrides": []
+      }
+    },
+    {
+      "title": "Heavy share % by strategy",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [
+        {
+          "expr": "100 * (sum by (strategy) (rate(routing_decisions_total{exported_tier=\"heavy\"}[1m])) or sum by (strategy) (rate(routing_decisions_total[1m])) * 0) / (sum by (strategy) (rate(routing_decisions_total[1m])) > 0)",
+          "legendFormat": "{{strategy}}",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "percent", "min": 0, "max": 100 },
+        "overrides": []
+      }
+    },
+    {
+      "title": "Gateway latency p95 by strategy (ms)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum by (le, strategy) (rate(gateway_latency_ms_bucket[30s])))",
+          "legendFormat": "{{strategy}} p95",
+          "refId": "A"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "ms" },
+        "overrides": []
+      }
+    },
+    {
+      "title": "Fallbacks and breaker state",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
+      "targets": [
+        {
+          "expr": "sum by (from_tier, to_tier, strategy) (rate(fallback_total[30s]))",
+          "legendFormat": "{{from_tier}} → {{to_tier}} fallback · {{strategy}}",
+          "refId": "A"
+        },
+        {
+          "expr": "label_replace(breaker_state, \"tier\", \"$1\", \"exported_tier\", \"(.*)\")",
+          "legendFormat": "{{tier}} breaker",
+          "refId": "B"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": { "unit": "short", "min": 0 },
+        "overrides": []
+      }
+    },
+    {
+      "title": "Request Rate per Tier (predictions/sec)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 16 },
       "targets": [
         {
           "expr": "sum(rate(predictions_total[1m])) by (tier)",
@@ -25,7 +94,7 @@
     {
       "title": "Inference Latency p95 per Tier (ms)",
       "type": "timeseries",
-      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 16 },
       "targets": [
         {
           "expr": "histogram_quantile(0.95, sum(rate(inference_latency_ms_bucket[1m])) by (le, tier))",
@@ -46,7 +115,7 @@
     {
       "title": "Average Prediction Confidence per Tier",
       "type": "timeseries",
-      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 },
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 24 },
       "targets": [
         {
           "expr": "sum(rate(prediction_confidence_sum[5m])) by (tier) / sum(rate(prediction_confidence_count[5m])) by (tier)",
@@ -62,7 +131,7 @@
     {
       "title": "Predictions by Tier (last 5m, total count)",
       "type": "piechart",
-      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 24 },
       "targets": [
         {
           "expr": "sum(increase(predictions_total[5m])) by (tier)",
@@ -74,7 +143,7 @@
     {
       "title": "Predictions by Class (last 5m)",
       "type": "bargauge",
-      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 16 },
+      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 32 },
       "targets": [
         {
           "expr": "sum(increase(predictions_total[5m])) by (predicted_class)",
@@ -86,7 +155,7 @@
     {
       "title": "HTTP Request Latency p95 (auto-instrumented, verify metric name)",
       "type": "timeseries",
-      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 26 },
+      "gridPos": { "h": 8, "w": 24, "x": 0, "y": 42 },
       "targets": [
         {
           "expr": "histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[1m])) by (le, handler))",
@@ -104,10 +173,10 @@
   "schemaVersion": 39,
   "tags": ["inferpilot"],
   "templating": { "list": [] },
-  "time": { "from": "now-15m", "to": "now" },
+  "time": { "from": "now-5m", "to": "now" },
   "timepicker": {},
   "timezone": "browser",
   "title": "InferPilot — Live Routing & Model Monitoring",
   "uid": "inferpilot-main",
-  "version": 1
+  "version": 2
 }

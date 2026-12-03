@@ -1,0 +1,1964 @@
+{
+  "generated_at": "2026-11-10T10:36:59Z",
+  "holdout": "data/iwildcam_final_holdout_subset",
+  "sources": [
+    "router/concurrent_experiment_raw_results.csv",
+    "router/concurrent_experiment_raw_v3a_full11.csv"
+  ],
+  "criteria": {
+    "HARD": "always_fast wrong in every observation; always_heavy correct in every observation; correctness_gate_router routed to heavy and correct in every observation",
+    "EASY": "always_fast correct in every observation; correctness_gate_router routed to fast or balanced and correct in every observation"
+  },
+  "stats": {
+    "holdout_images": 3556,
+    "matching_log_rows": 28529,
+    "hard_found": 124,
+    "easy_found": 52
+  },
+  "hard": [
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/37511.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 131.27,
+      "image_ok": true,
+      "score": 139.34,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            387.47
+          ]
+        },
+        "always_heavy": {
+          "n": 4,
+          "correct": 4,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            170.01,
+            1863.72,
+            698.96,
+            1146.38
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            310.29,
+            2060.99,
+            665.83
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/28511.jpg",
+      "true_label": "giraffa camelopardalis",
+      "category": "HARD",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 118.68,
+      "image_ok": true,
+      "score": 135.87,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            646.55,
+            1003.39
+          ]
+        },
+        "always_heavy": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            1332.39,
+            928.45,
+            994.57
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            1104.48,
+            2013.96
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/36882.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 126.15,
+      "image_ok": true,
+      "score": 133.46,
+      "observations": {
+        "always_fast": {
+          "n": 3,
+          "correct": 0,
+          "wrong": 3,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            186.7,
+            922.04,
+            1172.46
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            925.98
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            197.1,
+            208.98
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/36411.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 124.36,
+      "image_ok": true,
+      "score": 133.32,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            1967.07
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            147.05,
+            861.81
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            993.67,
+            1121.52,
+            687.22
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/37359.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 127.49,
+      "image_ok": true,
+      "score": 130.56,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            153.05,
+            1805.29
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            1041.77,
+            2332.49
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            2714.12
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/37358.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 127.31,
+      "image_ok": true,
+      "score": 130.55,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            1997.56,
+            1556.88
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            145.17
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            951.7,
+            2536.84
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/34921.jpg",
+      "true_label": "equus quagga",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 133.35,
+      "image_ok": true,
+      "score": 130.18,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "aepyceros melampus"
+          ],
+          "latency_ms": [
+            1388.36,
+            958.13
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "equus quagga"
+          ],
+          "latency_ms": [
+            185.6,
+            134.35
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "equus quagga"
+          ],
+          "latency_ms": [
+            812.82,
+            2340.74
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/32542.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 120.21,
+      "image_ok": true,
+      "score": 129.99,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            142.66,
+            952.85
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            2649.25
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            999.36,
+            2386.87
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/30681.jpg",
+      "true_label": "loxodonta africana",
+      "category": "HARD",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 138.9,
+      "image_ok": true,
+      "score": 129.75,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            161.66,
+            898.28
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            200.18
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            1505.0,
+            189.58
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/29154.jpg",
+      "true_label": "giraffa camelopardalis",
+      "category": "HARD",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 103.18,
+      "image_ok": true,
+      "score": 128.66,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "camelus dromedarius"
+          ],
+          "latency_ms": [
+            153.64,
+            703.94
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            150.03,
+            2244.62
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            680.49
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    }
+  ],
+  "easy": [
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/36312.jpg",
+      "true_label": "loxodonta africana",
+      "category": "EASY",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 126.93,
+      "image_ok": true,
+      "score": 130.52,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            233.77
+          ]
+        },
+        "always_heavy": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            157.08,
+            460.07,
+            1898.09
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            2210.81
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/28402.jpg",
+      "true_label": "loxodonta africana",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 90.18,
+      "image_ok": true,
+      "score": 127.65,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            508.34
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            202.97,
+            151.84
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "loxodonta africana"
+          ],
+          "latency_ms": [
+            213.05,
+            177.28
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/12916.jpg",
+      "true_label": "giraffa camelopardalis",
+      "category": "EASY",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 54.2,
+      "image_ok": true,
+      "score": 124.83,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            110.96
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            202.05,
+            166.11
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "giraffa camelopardalis"
+          ],
+          "latency_ms": [
+            229.99,
+            243.56
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/41919.jpg",
+      "true_label": "panthera onca",
+      "category": "EASY",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 53.0,
+      "image_ok": true,
+      "score": 123.74,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            199.81,
+            1003.45
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            186.53,
+            152.82
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            223.79,
+            214.72
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/42403.jpg",
+      "true_label": "puma concolor",
+      "category": "EASY",
+      "width": 796,
+      "height": 448,
+      "mean_brightness": 109.5,
+      "image_ok": true,
+      "score": 120.15,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            100.96,
+            1851.06
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            2493.32
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            232.29
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/784.jpg",
+      "true_label": "syncerus caffer",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 24.96,
+      "image_ok": true,
+      "score": 118.55,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            153.73
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            154.54
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            184.81,
+            226.52
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/26392.jpg",
+      "true_label": "panthera onca",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 57.69,
+      "image_ok": true,
+      "score": 118.11,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            133.37
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            602.17
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "panthera onca"
+          ],
+          "latency_ms": [
+            69.3,
+            160.95
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/25866.jpg",
+      "true_label": "puma concolor",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 56.67,
+      "image_ok": true,
+      "score": 116.03,
+      "observations": {
+        "always_fast": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            860.66
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            491.64
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            2338.11,
+            1565.15
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/26009.jpg",
+      "true_label": "leopardus pardalis",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 43.27,
+      "image_ok": true,
+      "score": 115.98,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "leopardus pardalis"
+          ],
+          "latency_ms": [
+            191.09,
+            537.5
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "urocyon cinereoargenteus"
+          ],
+          "latency_ms": [
+            155.03
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "leopardus pardalis"
+          ],
+          "latency_ms": [
+            192.52,
+            268.95
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    },
+    {
+      "image_path": "data/iwildcam_final_holdout_subset/images/26101.jpg",
+      "true_label": "puma concolor",
+      "category": "EASY",
+      "width": 560,
+      "height": 448,
+      "mean_brightness": 50.5,
+      "image_ok": true,
+      "score": 115.55,
+      "observations": {
+        "always_fast": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            206.45,
+            879.44
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            155.96
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "puma concolor"
+          ],
+          "latency_ms": [
+            181.51
+          ]
+        }
+      },
+      "sources": [
+        "concurrent_experiment_raw_results.csv",
+        "concurrent_experiment_raw_v3a_full11.csv"
+      ]
+    }
+  ],
+  "known": [
+    {
+      "image_id": "413",
+      "image_path": "data/iwildcam_final_holdout_subset/images/413.jpg",
+      "true_label": "myrmecophaga tridactyla",
+      "present_in_holdout": true,
+      "expected_category": "HARD",
+      "image": {
+        "width": 580,
+        "height": 448,
+        "mean_brightness": 81.65,
+        "image_ok": true
+      },
+      "evidence": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "madoqua guentheri"
+          ],
+          "latency_ms": [
+            797.18
+          ]
+        },
+        "always_heavy": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "myrmecophaga tridactyla"
+          ],
+          "latency_ms": [
+            798.63
+          ]
+        },
+        "correctness_gate_v3_router": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "papio anubis"
+          ],
+          "latency_ms": [
+            184.62,
+            1057.34
+          ]
+        },
+        "hybrid_dumb": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "myrmecophaga tridactyla"
+          ],
+          "latency_ms": [
+            355.42,
+            1564.63
+          ]
+        },
+        "round_robin": {
+          "n": 3,
+          "correct": 1,
+          "wrong": 2,
+          "tiers": [
+            "balanced",
+            "fast",
+            "heavy"
+          ],
+          "predicted": [
+            "madoqua guentheri",
+            "myrmecophaga tridactyla",
+            "papio anubis"
+          ],
+          "latency_ms": [
+            923.33,
+            198.65,
+            287.67
+          ]
+        },
+        "single_shot_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "myrmecophaga tridactyla"
+          ],
+          "latency_ms": [
+            196.39
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "413.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "fast",
+          "true": "myrmecophaga tridactyla",
+          "pred": "madoqua guentheri",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/fast_413.png"
+        },
+        {
+          "image": "413.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "balanced",
+          "true": "myrmecophaga tridactyla",
+          "pred": "papio anubis",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/balanced_413.png"
+        },
+        {
+          "image": "413.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "heavy",
+          "true": "myrmecophaga tridactyla",
+          "pred": "myrmecophaga tridactyla",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_413.png"
+        }
+      ]
+    },
+    {
+      "image_id": "25552",
+      "image_path": "data/iwildcam_final_holdout_subset/images/25552.jpg",
+      "true_label": "helarctos malayanus",
+      "present_in_holdout": true,
+      "expected_category": "HARD",
+      "image": {
+        "width": 597,
+        "height": 448,
+        "mean_brightness": 26.35,
+        "image_ok": true
+      },
+      "evidence": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "argusianus argus"
+          ],
+          "latency_ms": [
+            818.38
+          ]
+        },
+        "round_robin": {
+          "n": 3,
+          "correct": 1,
+          "wrong": 2,
+          "tiers": [
+            "balanced",
+            "heavy"
+          ],
+          "predicted": [
+            "helarctos malayanus",
+            "paguma larvata"
+          ],
+          "latency_ms": [
+            877.8,
+            350.99,
+            848.1
+          ]
+        },
+        "single_shot_router": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "paguma larvata"
+          ],
+          "latency_ms": [
+            1112.62,
+            1910.28
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "25552.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "fast",
+          "true": "helarctos malayanus",
+          "pred": "argusianus argus",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/fast_25552.png"
+        },
+        {
+          "image": "25552.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "balanced",
+          "true": "helarctos malayanus",
+          "pred": "paguma larvata",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/balanced_25552.png"
+        },
+        {
+          "image": "25552.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "heavy",
+          "true": "helarctos malayanus",
+          "pred": "helarctos malayanus",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_25552.png"
+        }
+      ]
+    },
+    {
+      "image_id": "24539",
+      "image_path": "data/iwildcam_final_holdout_subset/images/24539.jpg",
+      "true_label": "prionodon linsang",
+      "present_in_holdout": true,
+      "expected_category": "HARD",
+      "image": {
+        "width": 597,
+        "height": 448,
+        "mean_brightness": 42.28,
+        "image_ok": true
+      },
+      "evidence": {
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            589.16
+          ]
+        },
+        "correctness_gate_v3_router": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            1929.67
+          ]
+        },
+        "correctness_gate_v3a_router": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            1263.8
+          ]
+        },
+        "hybrid_dumb": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "prionodon linsang"
+          ],
+          "latency_ms": [
+            3365.3
+          ]
+        },
+        "round_robin": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "prionodon linsang"
+          ],
+          "latency_ms": [
+            197.2
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "24539.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "fast",
+          "true": "prionodon linsang",
+          "pred": "empty",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/fast_24539.png"
+        },
+        {
+          "image": "24539.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "balanced",
+          "true": "prionodon linsang",
+          "pred": "empty",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/balanced_24539.png"
+        },
+        {
+          "image": "24539.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "heavy",
+          "true": "prionodon linsang",
+          "pred": "prionodon linsang",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_24539.png"
+        }
+      ]
+    },
+    {
+      "image_id": "24542",
+      "image_path": "data/iwildcam_final_holdout_subset/images/24542.jpg",
+      "true_label": "prionodon linsang",
+      "present_in_holdout": true,
+      "expected_category": "HARD",
+      "image": {
+        "width": 597,
+        "height": 448,
+        "mean_brightness": 41.0,
+        "image_ok": true
+      },
+      "evidence": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            118.92
+          ]
+        },
+        "always_heavy": {
+          "n": 3,
+          "correct": 3,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "prionodon linsang"
+          ],
+          "latency_ms": [
+            1981.86,
+            184.63,
+            2259.58
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            1829.09
+          ]
+        },
+        "correctness_gate_v3_router": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            121.38
+          ]
+        },
+        "hybrid_gate": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            951.11
+          ]
+        },
+        "ml_router": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            2938.8,
+            2563.32
+          ]
+        },
+        "round_robin": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "empty"
+          ],
+          "latency_ms": [
+            1666.09
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "24542.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "fast",
+          "true": "prionodon linsang",
+          "pred": "empty",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/fast_24542.png"
+        },
+        {
+          "image": "24542.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "balanced",
+          "true": "prionodon linsang",
+          "pred": "empty",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/balanced_24542.png"
+        },
+        {
+          "image": "24542.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "heavy",
+          "true": "prionodon linsang",
+          "pred": "prionodon linsang",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_24542.png"
+        }
+      ]
+    },
+    {
+      "image_id": "8568",
+      "image_path": "data/iwildcam_final_holdout_subset/images/8568.jpg",
+      "true_label": "tamandua mexicana",
+      "present_in_holdout": true,
+      "expected_category": "HARD",
+      "image": {
+        "width": 796,
+        "height": 448,
+        "mean_brightness": 89.99,
+        "image_ok": true
+      },
+      "evidence": {
+        "always_fast": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "mazama temama"
+          ],
+          "latency_ms": [
+            194.65
+          ]
+        },
+        "always_heavy": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "tamandua mexicana"
+          ],
+          "latency_ms": [
+            133.55,
+            1727.76
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 2,
+          "correct": 0,
+          "wrong": 2,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "macaca sp"
+          ],
+          "latency_ms": [
+            93.63,
+            189.18
+          ]
+        },
+        "hybrid_gate": {
+          "n": 3,
+          "correct": 0,
+          "wrong": 3,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "macaca sp"
+          ],
+          "latency_ms": [
+            1360.88,
+            1569.87,
+            3425.14
+          ]
+        },
+        "rule_based": {
+          "n": 1,
+          "correct": 0,
+          "wrong": 1,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "mazama temama"
+          ],
+          "latency_ms": [
+            1062.55
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "8568.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "fast",
+          "true": "tamandua mexicana",
+          "pred": "mazama temama",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/fast_8568.png"
+        },
+        {
+          "image": "8568.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "balanced",
+          "true": "tamandua mexicana",
+          "pred": "macaca sp",
+          "correct": "0",
+          "file": "reports/gradcam_iwildcam/balanced_8568.png"
+        },
+        {
+          "image": "8568.jpg",
+          "role": "disagree_fast-wrong_heavy-right",
+          "tier": "heavy",
+          "true": "tamandua mexicana",
+          "pred": "tamandua mexicana",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_8568.png"
+        }
+      ]
+    },
+    {
+      "image_id": "13025",
+      "image_path": "data/iwildcam_final_holdout_subset/images/13025.jpg",
+      "true_label": "syncerus caffer",
+      "present_in_holdout": true,
+      "expected_category": "EASY",
+      "image": {
+        "width": 796,
+        "height": 448,
+        "mean_brightness": 26.78,
+        "image_ok": true
+      },
+      "evidence": {
+        "always_fast": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "fast"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            126.04,
+            186.05
+          ]
+        },
+        "correctness_gate_router": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            1876.39
+          ]
+        },
+        "hybrid_dumb": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            4933.34
+          ]
+        },
+        "hybrid_gate": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            2869.09,
+            1398.51
+          ]
+        },
+        "round_robin": {
+          "n": 2,
+          "correct": 2,
+          "wrong": 0,
+          "tiers": [
+            "balanced",
+            "heavy"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            161.58,
+            149.62
+          ]
+        },
+        "rule_based": {
+          "n": 1,
+          "correct": 1,
+          "wrong": 0,
+          "tiers": [
+            "heavy"
+          ],
+          "predicted": [
+            "syncerus caffer"
+          ],
+          "latency_ms": [
+            2182.21
+          ]
+        }
+      },
+      "selection": [
+        {
+          "image": "13025.jpg",
+          "role": "agree_all-correct",
+          "tier": "fast",
+          "true": "syncerus caffer",
+          "pred": "syncerus caffer",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/fast_13025.png"
+        },
+        {
+          "image": "13025.jpg",
+          "role": "agree_all-correct",
+          "tier": "balanced",
+          "true": "syncerus caffer",
+          "pred": "syncerus caffer",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/balanced_13025.png"
+        },
+        {
+          "image": "13025.jpg",
+          "role": "agree_all-correct",
+          "tier": "heavy",
+          "true": "syncerus caffer",
+          "pred": "syncerus caffer",
+          "correct": "1",
+          "file": "reports/gradcam_iwildcam/heavy_13025.png"
+        }
+      ]
+    }
+  ]
+}
