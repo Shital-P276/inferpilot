@@ -35,3 +35,4 @@ router/core_experiment_raw_results.csv
 Thumbs.db
 .vscode/
 *.swp
+inferpilot_checkpoints_iwildcam-20260902T140512Z-1-001.zip
